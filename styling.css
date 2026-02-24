@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background: url("wade-meng-LgCj9qcrfhI-unsplash.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.navbar {
+    background: linear-gradient(to right, purple, rgba(135, 70, 156, 0.6));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    flex-wrap: wrap;   
+}
+.tech {
+    display: flex;
+    align-items: center;
+    font-size: xx-large;
+    color: orange;
+    margin-left: 20px;
+}
+
+
+.refr {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px;
+    margin-right: 50px;
+}
+
+.refr a {
+    color: rgb(53, 146, 10);
+    text-transform: capitalize;
+}
+
+.navbar .refr a:hover {
+    color: rgb(17, 103, 216);
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+
+#search {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid black;
+   
+    width: 100%;
+    min-width: 300px;
+
+    text-align: center;
+}
+
+.search button {
+    background-color: blue;
+    margin-left: 5px;
+    margin-top: 5px;
+    border-radius: 10px;
+    height: 30px;
+    width: 60px;
+    border: none;
+    cursor: auto;
+}
+
+.search button:hover {
+    background-color: rgb(108, 108, 237);
+    cursor: pointer;
+}
+
+.main1 h1 {
+    margin-bottom: 50px;
+    color: rgb(201, 25, 25);
+    font-size: 70px;
+
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+
+
+.main1 {
+    margin-left: 150px;
+    margin-top: 130px;
+    border: none;
+    background: transparent;
+}
+
+.tech img {
+    height: 50px;
+    border-radius: 50%;
+    margin-left: 10px;
+    box-shadow: 0 0 5px violet;
+}
+
+.main1 button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(9, 39, 204);
+    width: 100px;
+    height: 35px;
+    border-radius: 10px;
+    color: #f0f0f0;
+    border: none;
+    margin-left: 150px;
+    margin-top: 50px;
+    font-size: x-large;
+    cursor: pointer;
+}
+
+.main1 #button1 {
+    display: flex;
+    justify-content: end;
+    margin-right: 50px;
+}
+
+.main1 button:hover {
+    background-color: rgb(176, 204, 35);
+    transition-duration: 0.3s;
+}
+
+.main1 p {
+    color: #2ce3dd;
+    font-size: 50px;
+    text-shadow: 0 0 10px rgb(96, 6, 251);
+    word-spacing: 5px;
+    line-height: 50px;
+    
+    font-family: "Dancing Script", cursive;
+   
+    font-style: normal;
+}
+
+
+.centre1 {
+    display: flex;
+    flex-direction: column 1f 1f;
+}
+
+.login {
+    margin-top: 100px;
+    margin-left: 100px;
+    text-align: center;
+    border: 1px solid rgb(107, 102, 102);
+    border-radius: 20px;
+    height: 450px;
+    border-collapse: collapse;
+}
+
+.login input {
+    margin: 20px;
+    opacity: 1;
+}
+
+#username {
+    padding: 10px;
+    width: 350px;
+    border-radius: 20px;
+    background: transparent;
+    text-align: center;
+    color: #f0f0f0;
+    font-size: larger;
+    letter-spacing: 2px;
+    border: 1px solid rgb(176, 162, 162);
+    text-transform: uppercase;
+}
+
+#password {
+    padding: 10px;
+    width: 350px;
+    border-radius: 20px;
+    background: transparent;
+    text-align: center;
+    color: #f0f0f0;
+    font-size: larger;
+    letter-spacing: 2px;
+    border: 1px solid rgb(176, 162, 162);
+
+}
+
+#email {
+    padding: 10px;
+    width: 350px;
+    border-radius: 20px;
+    background: transparent;
+    text-align: center;
+    color: #f0f0f0;
+    font-size: larger;
+    letter-spacing: 2px;
+    border: 1px solid rgb(176, 162, 162);
+    writing-mode: horizontal-tb;
+}
+
+#username:focus,
+#password:focus,
+#email:focus {
+    outline: none;
+    border: 1px solid rgb(162, 156, 156);
+}
+
+#username::placeholder,
+#password::placeholder,
+#email::placeholder {
+    color: rgb(127, 120, 120);
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.login h1 {
+    margin: 9px;
+    color: rgb(251, 216, 21);
+}
+
+.login button {
+    margin-top: 20px;
+    width: 70%;
+    background-color: green;
+    border-radius: 20px;
+    height: 50px;
+    border: none;
+}
+
+.login button:hover {
+    background-color: rgb(60, 197, 60);
+    cursor: pointer;
+}
+
+#sign {
+    margin-top: 20px;
+    color: black;
+    text-align: start;
+    font-size: larger;
+    text-transform: capitalize;
+}
+
+#sign a {
+    color: rgb(50, 50, 148);
+}
+
+#sign a:hover {
+    color: red;
+}
+
+footer {
+    text-align: end;
+    color: white;
+    font-size: large;
+    margin-top: 130px;
+    margin-right: 10px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .tech {
+        margin: 10px 0;
+    }
+
+    .refr {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #search {
+        max-width: 250px;
+    }
+
+}
